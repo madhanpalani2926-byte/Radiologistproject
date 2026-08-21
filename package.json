@@ -10,6 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@cornerstonejs/core": "^5.8.2",
+    "@cornerstonejs/dicom-image-loader": "^5.8.2",
+    "@cornerstonejs/nifti-volume-loader": "^5.8.2",
+    "@cornerstonejs/tools": "^5.8.2",
+    "@icr/polyseg-wasm": "^0.4.0",
     "@tailwindcss/vite": "^4.3.3",
     "axios": "^1.19.0",
     "react": "^19.2.8",

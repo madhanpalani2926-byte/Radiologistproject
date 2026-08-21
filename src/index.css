@@ -1,1 +1,15 @@
 @import "tailwindcss";
+/*@keyframes scannerMove {
+  0% {
+    top: 0%;
+  }
+
+  100% {
+    top: 100%;
+  }
+}
+
+.scanner-line {
+  top: 0;
+  animation: scannerMove 2.5s linear infinite;
+}
